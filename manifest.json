@@ -1,0 +1,123 @@
+{
+  "name": "dr-bot",
+  "version": "v8.0.0",
+  "tag": "v8.0.0",
+  "description": "Dr Bot skill pack for Grok Bot: 12 skills, 7 routines, 13 memories. Optional alternative to the template plus setup prompt.",
+  "counts": {
+    "skills": 12,
+    "routines": 7,
+    "memories": 13
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "196c96d921b3961f2934759344a6fd601dd814aff4475c0997e9bb82df1b7226",
+      "size": 2687
+    },
+    {
+      "path": "bootstrap.md",
+      "sha256": "b9d599e9b59979faff67554898cc81b73fc23e59767ef11e59507e5057099a12",
+      "size": 4224
+    },
+    {
+      "path": "memories.md",
+      "sha256": "42f6b7f1f92b3ca850d4219bb1accc0dd40d708e88686f572d397a237f98ed5d",
+      "size": 5941
+    },
+    {
+      "path": "routines/daily-chat-check.md",
+      "sha256": "f1fdfa3f95a032d2f4646dfbcae3d02a9d52defbe28c2e8747b2abf4c88b4957",
+      "size": 3758
+    },
+    {
+      "path": "routines/midweek-usage-pacing.md",
+      "sha256": "aba526d74530fb14e86dfb6b659f4e7a8943207a2c8619d9746e7875547aca70",
+      "size": 1203
+    },
+    {
+      "path": "routines/monthly-bot-review.md",
+      "sha256": "315cb6f83863cc4b287e58d2a32ea8954132bd38b9227a17a2aca82f0ed915e9",
+      "size": 1580
+    },
+    {
+      "path": "routines/quarterly-overlap-audit.md",
+      "sha256": "f9dcb2ad836537b5b3e1e918d8cab66f9ff7265ac9cff693eb4266dc28a3cb39",
+      "size": 1404
+    },
+    {
+      "path": "routines/timezone-watch.md",
+      "sha256": "61f4377a6eab224bac8d235a1450538407742ceb78a936f99740c12e3e94dc01",
+      "size": 2587
+    },
+    {
+      "path": "routines/weekly-automation-ideas.md",
+      "sha256": "7313186871f27e489a8f2f1d1a631553adfa10ab776852cf173b0c3c101718a1",
+      "size": 2069
+    },
+    {
+      "path": "routines/weekly-routine-check.md",
+      "sha256": "6454f4e8bce57c5cf907ea519b3826d9424cea5178e3790085566c5a9a937fc1",
+      "size": 3358
+    },
+    {
+      "path": "skills/automation-ideas/SKILL.md",
+      "sha256": "f3343dd1decf10d98c2d7122a4a97ecbcbd65d4e02e9ec139f2380ddd5013a99",
+      "size": 2141
+    },
+    {
+      "path": "skills/bot-design/SKILL.md",
+      "sha256": "65bfb3920208beafe3a157f4c00dd6c4cf2cc79ab5612599b77d5a8250713ca5",
+      "size": 15500
+    },
+    {
+      "path": "skills/bot-designer-getting-started/SKILL.md",
+      "sha256": "e2aec5ce1758f7c0b242203c707c2d16b6cc2763b7726bcbbcf7917a62bbbf43",
+      "size": 7374
+    },
+    {
+      "path": "skills/bot-roster/SKILL.md",
+      "sha256": "558eef94f3515db7b1474ea2b17cdc9cf9f340dcba768c5df9b498985b4dcd31",
+      "size": 3536
+    },
+    {
+      "path": "skills/daily-chat-check/SKILL.md",
+      "sha256": "d49a0696d0f9d28a00b97b68391a5a7144be248f950cb2c70e5fec68f780d9d9",
+      "size": 9420
+    },
+    {
+      "path": "skills/health-check-scripts/SKILL.md",
+      "sha256": "e5d6f11550d5c78b65295340760fd52164116a0aa1256680ef19b06be78f8ebe",
+      "size": 16989
+    },
+    {
+      "path": "skills/review-an-added-bot/SKILL.md",
+      "sha256": "34c114d81e3842010ffd70a63e5337eb04cb82262e784f96c2c30331a4bbffac",
+      "size": 5571
+    },
+    {
+      "path": "skills/timezone-watch/SKILL.md",
+      "sha256": "c423d11b6fcad45af1404c5e80d22ffa694d645ebb754923f0df571232a0a6c9",
+      "size": 3553
+    },
+    {
+      "path": "skills/usage-pacing/SKILL.md",
+      "sha256": "aa9ce7463a48472fd35a6f660cf03c71bce4045fdd5f3e2ffd276fa7d5c534cc",
+      "size": 1473
+    },
+    {
+      "path": "skills/weekly-routine-check/SKILL.md",
+      "sha256": "b985da0db63fd7d9d2f71c20c029b41eed5f71b3dc466c36871b786f6e0baa9c",
+      "size": 15572
+    },
+    {
+      "path": "skills/writing-for-agents/SKILL.md",
+      "sha256": "bc87fc54488a3a9d225cf89fd695897cf3a9e602f45addf08e1d277e863abf76",
+      "size": 10782
+    },
+    {
+      "path": "skills/writing-rules/SKILL.md",
+      "sha256": "df75c17b5147253b04713ee81e97b05a6561a2adfa6dd1e1b35db654c9180f75",
+      "size": 5239
+    }
+  ]
+}
